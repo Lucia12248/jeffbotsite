@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title> Jeff the Land Shark Bot</title>
+    <style>
+    body {
+        text-align: center;
+    }
+    .commands {
+        text-align: left;
+        display: inline-block;
+    }
+    </style>
+</head>
+
+<body>
+<!-- change background? -->
+
+<!-- have box around text? -->
+
+<h3> Home</h3>
+<hr>
+<h2> Welcome to the official website of</h2>
+<h1> Jeff Bot</h1>
+
+<!-- probably have the above be an image -->
+<!-- also hamburger menu for home, download, controls, credits -->
+
+<hr>
+<img src="{{ url_for('static', filename = 'Jeff message example.png') }}">
+
+<hr>
+<a href = "/pressed">
+   <button> Get Jeff Bot Now!</button>
+</a>
+
+{% if counterh > MAXH %}
+    <h4> Join over {{counterh}} interested guests!</h4>
+{% elif counterh == 1 %}
+    <h4> Join {{counterh}} interested guest!</h4>
+{% elif counterh == 0 %}
+    <h4> Be our first interested guest!</h4>
+{% else %}
+    <h4> Join {{counterh}} interested guests!</h4>
+{% endif %}
+
+<hr>
+<h3> Commands</h3>
+<div class = "commands">
+    <p> /about - A little basic information about the bot</p>
+    <p> /jeff - Sends an image of Jeff in the channel the command was used</p>
+    <p> /jeffnom - Jeff will eat the entered in user, increasing their 'nom count' by one</p>
+    <p> /jeffspeak - Jeff responds to a block of text said to him</p>
+    <p> /nomcount - Gives the 'nom count' of a specific user</p>
+    <p> /nomleaderboard - Gives the top five users with the highest 'nom counts'</p>
+    <p> /donatejeff - Sends the Jeff Bot Development teams your submitted picture for review. Images that pass will be incorporated into the /jeff command</p>
+    <p> /ping - Pings the Jeff Bot and returns the roundtrip latency</p>
+</div>
+
+
+
+<!-- cute picture of jeff -->
+<hr>
+<h3> The Jeff Bot Team</h3>
+<p> jwmo - Head Developer, Lead Architect, Creative Director, Lead QA Engineer, Technical Director, UI/UX Designer</p>
+<p> -"i love jeff"</p>
+<p> crabkevin - Lead Database Developer</p>
+<p> - "It is a solid piece of work, representing our passion for coding and video games"</p>
+<p> gavdingo - QA analyst, Licensing & Assets Manager</p>
+<p> - "I hate java script"</p>
+<p> woofie - Lead Asset Coordinator, Ultimate Jeff Lover, QA Analyst</p>
+<p> - "hi" </p>
+</body>
+</html>
